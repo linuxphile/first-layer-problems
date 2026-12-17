@@ -10,16 +10,22 @@ Section through the base, front on the left:
 
 ## Status
 
-Work in progress. This design has not been printed.
+Work in progress. This generic design has not been printed. A character version built on the same puck and switch has been printed and is in use.
 
 - The build passes its checks: closed solids, print volume, and no overlap between the parts or with stand-ins for the puck and switch.
-- **Known risk: the switch.** The on/off button is pressed through a 6 mm hole in the top of the base. The position, height and travel of the button on the inline switch were assumed, not measured. A related build that used the same switch with a printed plunger did not operate the button reliably. Measure the switch and set `button_offset_x`, `button_offset_y` and `button_d` in `source/lamp/params.py` before printing the base.
+- **Known risk: the switch.** The on/off button is pressed through a 6 mm hole in the top of the base. The position, height and travel of the button on the inline switch were assumed, not measured. In the printed Ghostface version, which uses the same switch, a printed plunger did not operate the button reliably; a cutout large enough to press the button directly with a fingertip does work. The 6 mm hole in this design is closer to the first arrangement than the second and has not been tested. Measure the switch and set `button_offset_x`, `button_offset_y` and `button_d` in `source/lamp/params.py` before printing the base, or enlarge the opening.
 - Brightness falls off from the bottom of the stem to the top. This is accepted in the design.
 - Stability with headphones on the cradle has not been tested.
 
 ## Why
 
-The goal was one object on the desk in place of two: a headphone stand that is also an ambient light. Requirements:
+The author's son had been borrowing the household's Bose QuietComfort headphones and leaving them wherever he last used them. A pair of Beats of his own did not change the habit. He is also a big fan of the Scream films.
+
+The answer was a gift: a Ghostface headphone stand that lights up, a variation on the MakerWorld and Bambu Lab LED lamp kit projects. The headphones get one place to live, and the stand is something he wants on his desk.
+
+This folder holds the generic design that came first, a plain stand with a glowing stem. The Ghostface version that was printed and given is built on a third-party figure model licensed for personal use only, so it is not published here. Versions based on characters the author's daughters like are planned.
+
+Requirements for the generic design:
 
 - Hold over-ear headphones by the headband without deforming the pads.
 - The stem glows. It is ambient light, not a task light.
