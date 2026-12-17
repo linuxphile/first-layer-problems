@@ -1,0 +1,254 @@
+dimscale 1.5
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+-layer m HID c cyan HID
+
+-layer m TOOL c magenta TOOL
+
+-layer m NOTE c yellow NOTE
+
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 0,270 7 0 SHEET shelf_2bay   units: mm
+
+-layer m GEO c white GEO
+
+rectang 0,0 200,200
+rectang 5,5 195,200
+-layer m HID c cyan HID
+
+circle 50,100 d 5.5
+circle 150,100 d 5.5
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 0,245 4 0 UNDERSIDE VIEW (floor, front edge at bottom). PRINT: back wall down
+
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,0 200,0 100,-20
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,0 0,200 -25,100
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,100 50,100 12,212
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 200,100 200,200 225,150
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimdiameter 151.945,101.945 165,150
+-layer m GEO c white GEO
+
+rectang 330,0 530,130
+circle 350,115 d 9
+circle 510,115 d 9
+circle 430,65 d 5.5
+circle 390,20 d 10
+circle 470,20 d 10
+-layer m DIM c green DIM
+
+dimlinear 330,0 530,0 430,-30
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 330,0 330,130 300,65
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 350,115 510,115 430,150
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 530,0 530,115 555,57.5
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimdiameter 513.182,118.182 550,145
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 330,65 430,65 380,79
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 530,0 530,65 580,32.5
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimdiameter 430,67.75 455,100
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 330,20 390,20 350,8
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 330,0 330,20 275,10
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 330,160 4 0 END VIEW (+X face): rod holes d9, joint holes d5.5, key cones d10
+
+-layer m GEO c white GEO
+
+rectang 0,-220 200,-90
+rectang 5,-202.75 20,-197.25
+rectang 30,-202.75 45,-197.25
+rectang 55,-202.75 70,-197.25
+rectang 80,-202.75 95,-197.25
+rectang 105,-202.75 120,-197.25
+rectang 130,-202.75 145,-197.25
+rectang 155,-202.75 170,-197.25
+rectang 180,-202.75 195,-197.25
+rectang 5,-127.75 20,-122.25
+rectang 30,-127.75 45,-122.25
+rectang 55,-127.75 70,-122.25
+rectang 80,-127.75 95,-122.25
+rectang 105,-127.75 120,-122.25
+rectang 130,-127.75 145,-122.25
+rectang 155,-127.75 170,-122.25
+rectang 180,-127.75 195,-122.25
+-layer m DIM c green DIM
+
+dimlinear 12.5,-125 37.5,-125 25,-105
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 5,-202.75 20,-202.75 37.5,-235
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,-220 0,-200 -30,-210
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,-220 0,-125 -55,-172.5
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 200,-202.75 200,-197.25 220,-200
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 200,-220 200,-90 245,-155
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,-220 200,-220 100,-260
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 0,-78 4 0 BACK VIEW: wall slots 15 x 5.5, pitch 25
+
+-layer m GEO c white GEO
+
+rectang 0,-460 200,-330
+rectang 5,-456 195,-336
+rectang 48.5,-344 51.5,-336
+rectang 98.5,-344 101.5,-336
+rectang 148.5,-344 151.5,-336
+-layer m DIM c green DIM
+
+dimlinear 0,-460 0,-330 -30,-395
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 200,-460 200,-456 225,-458
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 200,-336 200,-330 250,-333
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 48.5,-330 51.5,-330 75,-320
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 51.5,-344 51.5,-336 70,-340
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,-460 200,-460 100,-500
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 0,-302 4 0 FRONT VIEW: 3 ribs 3 wide, 8 high, front to back
+
+-layer m GEO c white GEO
+
+line 330,-460 530,-460 530,-456 335,-456 335,-344 530,-344 530,-330 330,-330 330,-460
+
+circle 350,-345 d 9
+circle 510,-345 d 9
+-layer m DIM c green DIM
+
+dimlinear 330,-460 330,-330 300,-395
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 530,-460 530,-456 555,-458
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 530,-336 530,-330 580,-333
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 330,-460 335,-460 360,-475
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 330,-460 530,-460 430,-500
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 330,-302 4 0 SECTION through rib at x = 50 (rib shown thickened under top)
+
+-layer m GEO c white GEO
+

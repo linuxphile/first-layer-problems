@@ -1,0 +1,175 @@
+dimscale 1.5
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+-layer m HID c cyan HID
+
+-layer m TOOL c magenta TOOL
+
+-layer m NOTE c yellow NOTE
+
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 0,293 7 0 SHEET side_panel   units: mm
+
+-layer m GEO c white GEO
+
+rectang 0,0 200,248
+rectang 3,3 32.5,30.5
+rectang 3,33.5 32.5,198.5
+rectang 3,201.5 32.5,245
+rectang 35.5,3 164.5,30.5
+rectang 35.5,33.5 164.5,198.5
+rectang 35.5,201.5 164.5,245
+rectang 167.5,3 197,30.5
+rectang 167.5,33.5 197,198.5
+rectang 167.5,201.5 197,245
+-layer m HID c cyan HID
+
+circle 20,90 d 36
+circle 20,220 d 36
+circle 180,90 d 36
+circle 180,220 d 36
+-layer m GEO c white GEO
+
+circle 20,90 d 9
+circle 20,220 d 9
+circle 180,90 d 9
+circle 180,220 d 9
+circle 100,50 d 5.5
+circle 100,170 d 5.5
+circle 50,75 d 14
+circle 50,75 d 5.6
+circle 150,75 d 14
+circle 150,75 d 5.6
+circle 50,175 d 14
+circle 50,175 d 5.6
+circle 150,175 d 14
+circle 150,175 d 5.6
+-layer m HID c cyan HID
+
+circle 60,20 d 10.4
+circle 140,20 d 10.4
+circle 60,125 d 10.4
+circle 140,125 d 10.4
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,0 200,0 100,-30
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,0 0,248 -30,124
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,90 20,90 10,-15
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 20,90 180,90 100,-50
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 200,0 200,90 225,45
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 200,0 200,220 250,110
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimdiameter 175.5,90 115,105
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 200,0 200,50 275,25
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 200,0 200,170 300,85
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimdiameter 100,47.25 120,28
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimdiameter 150,177.8 120,190
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 50,75 150,75 100,57
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 50,75 50,175 30,125
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimdiameter 45.05,70.05 10,60
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,75 50,75 25,53
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 50,0 50,75 64,37.5
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 0,278 3.5 0 OUTER FACE (inner face down in print). Pockets between ribs; hidden lines: washer seats d36 and key socket mouths d10.4
+
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 0,268 3.5 0 Ribs 3 wide, cross ribs at y=34/166 and z=32/200. Insert holes d5.6 x 6 deep, in d14 bosses
+
+-layer m GEO c white GEO
+
+rectang 400,0 408,248
+line 405,0 405,248
+
+-layer m DIM c green DIM
+
+dimlinear 400,0 408,0 428,-30
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 400,248 405,248 430,268
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 408,0 408,248 433,124
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 400,278 3.5 0 EDGE VIEW: plate 5, ribs and bosses to 8
+
+-layer m GEO c white GEO
+

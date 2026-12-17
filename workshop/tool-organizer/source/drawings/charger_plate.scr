@@ -1,0 +1,162 @@
+dimscale 1.5
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+-layer m HID c cyan HID
+
+-layer m TOOL c magenta TOOL
+
+-layer m NOTE c yellow NOTE
+
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 40,252 7 0 SHEET charger_plate   units: mm
+
+-layer m GEO c white GEO
+
+rectang 40,65 160,185
+rectang 40,91.3 152,98.7
+rectang 40,92.8 152,97.2
+rectang 40,121.3 152,128.7
+rectang 40,122.8 152,127.2
+rectang 40,151.3 152,158.7
+rectang 40,152.8 152,157.2
+circle 50,75 d 14
+circle 50,75 d 4.5
+circle 50,75 d 8
+circle 150,75 d 14
+circle 150,75 d 4.5
+circle 150,75 d 8
+circle 50,175 d 14
+circle 50,175 d 4.5
+circle 50,175 d 8
+circle 150,175 d 14
+circle 150,175 d 4.5
+circle 150,175 d 8
+-layer m DIM c green DIM
+
+dimlinear 40,65 160,65 100,40
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 40,65 40,185 15,125
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 50,175 150,175 100,203
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 160,75 160,175 185,125
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 160,95 160,125 210,110
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 160,125 160,155 210,140
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 152,95 160,95 156,15
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimdiameter 45.05,70.05 10,60
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimdiameter 151.591,73.409 140,55
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimdiameter 152.828,177.828 155,197
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 50,151.3 50,158.7 70,155
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 60,152.8 60,157.2 80,155
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 40,235 4 0 FACE VIEW (slotted face; print face down, bosses up)
+
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 40,225 3 0 T-slot tracks along Y: neck 4.4, channel 7.4 x 2.8
+
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 40,219 3 0 open at low-y edge, closed 8 short of high-y edge
+
+-layer m GEO c white GEO
+
+rectang 305,65 315,185
+rectang 290,68 305,82
+rectang 290,168 305,182
+rectang 310.2,91.3 313,98.7
+rectang 311.6,92.8 315,97.2
+rectang 310.2,121.3 313,128.7
+rectang 311.6,122.8 315,127.2
+rectang 310.2,151.3 313,158.7
+rectang 311.6,152.8 315,157.2
+-layer m DIM c green DIM
+
+dimlinear 290,65 305,65 297.5,40
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 305,65 315,65 340,40
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 290,65 315,65 302.5,15
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 290,68 290,82 265,75
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 315,65 315,185 340,125
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 290,235 4 0 EDGE VIEW from low-y edge
+
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 290,225 3 0 Track skin over channel 2
+
+-layer m GEO c white GEO
+

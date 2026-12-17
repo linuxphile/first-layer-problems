@@ -1,0 +1,123 @@
+dimscale 1.5
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+-layer m HID c cyan HID
+
+-layer m TOOL c magenta TOOL
+
+-layer m NOTE c yellow NOTE
+
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 0,305 7 0 SHEET side_section   units: mm
+
+-layer m GEO c white GEO
+
+line 0,0 90,0 90,6 5,6 5,101 200,101 200,105 0,105 0,0
+
+line 0,105 200,105 200,109 5,109 5,221 200,221 200,235 0,235 0,105
+
+circle 20,90 d 9
+circle 20,220 d 9
+circle 180,90 d 9
+circle 180,220 d 9
+-layer m TOOL c magenta TOOL
+
+rectang 12,6 197,81
+rectang 127,-120 177,6
+rectang 67,-180 197,-120
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,0 200,0 100,-200
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 200,0 200,105 230,52.5
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 200,105 200,235 230,170
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 75,0 75,6 50,3
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 200,101 200,105 260,103
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 200,105 200,109 285,107
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 200,229 200,235 310,232
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,235 5,235 30,250
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 90,0 200,0 145,-25
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 20,220 180,220 100,275
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,0 0,90 -30,45
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,0 0,220 -55,110
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimdiameter 183.182,223.182 155,255
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 310,0 4 0 SECTION through bay centre x = 50
+
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 310,-15 4 0 Magenta: stand-in tool (illustrative, not a part)
+
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 310,-30 4 0 Tool body 185 x 65 x 75, neck 38 wide x 50
+
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 310,-45 4 0 Battery 90 x 130 x 60, hangs 120 below floor
+
+-layer m GEO c white GEO
+

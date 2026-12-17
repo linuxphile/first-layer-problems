@@ -1,0 +1,229 @@
+dimscale 1.5
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+-layer m HID c cyan HID
+
+-layer m TOOL c magenta TOOL
+
+-layer m NOTE c yellow NOTE
+
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 0,300 7 0 SHEET hanger_2bay   units: mm
+
+-layer m GEO c white GEO
+
+rectang 0,0 200,200
+rectang 5,5 195,200
+line 97.5,0 97.5,195
+
+line 102.5,0 102.5,195
+
+line 70,0 70,90 69.319,95.176 67.321,100 64.142,104.142 60,107.321 55.176,109.319 50,110 44.824,109.319 40,107.321 35.858,104.142 32.679,100 30.681,95.176 30,90 30,0
+
+line 170,0 170,90 169.319,95.176 167.321,100 164.142,104.142 160,107.321 155.176,109.319 150,110 144.824,109.319 140,107.321 135.858,104.142 132.679,100 130.681,95.176 130,90 130,0
+
+-layer m HID c cyan HID
+
+circle 50,100 d 5.5
+circle 150,100 d 5.5
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 0,280 4 0 UNDERSIDE VIEW (floor, front edge at bottom). PRINT: back wall down
+
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 30,0 70,0 50,-15
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 50,0 150,0 100,-40
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,0 200,0 100,-65
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,0 0,200 -25,100
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 200,0 200,110 220,55
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,100 50,100 12,212
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 200,100 200,200 245,150
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimdiameter 151.945,101.945 165,150
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 0,265 3.5 0 Floor strips: 30 wide at end walls, 60 under divider
+
+-layer m GEO c white GEO
+
+rectang 330,0 530,105
+circle 350,90 d 9
+circle 510,90 d 9
+circle 430,50 d 5.5
+circle 390,20 d 10
+circle 470,20 d 10
+-layer m DIM c green DIM
+
+dimlinear 330,0 530,0 430,-30
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 330,0 330,105 300,52.5
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 350,90 510,90 430,125
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 530,0 530,90 555,45
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimdiameter 513.182,93.182 550,120
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 330,50 430,50 380,64
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 530,0 530,50 580,25
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimdiameter 430,52.75 455,85
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 330,20 390,20 350,8
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 330,0 330,20 275,10
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 330,135 4 0 END VIEW (+X face): rod holes d9, joint holes d5.5, key cones d10
+
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 330,-80 3.5 0 Key cones d10 x 2 high on +X face; sockets on -X face
+
+-layer m GEO c white GEO
+
+rectang 0,-235 200,-130
+rectang 5,-229 195,-134
+rectang 97.5,-229 102.5,-134
+-layer m DIM c green DIM
+
+dimlinear 0,-235 0,-130 -30,-182.5
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 200,-235 200,-229 225,-232
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 200,-134 200,-130 250,-132
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,-235 5,-235 30,-250
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,-235 200,-235 100,-275
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 0,-115 4 0 FRONT VIEW: clear height 95, divider 5 thick
+
+-layer m GEO c white GEO
+
+line 330,-235 420,-235 420,-229 335,-229 335,-134 530,-134 530,-130 330,-130 330,-235
+
+circle 350,-145 d 9
+circle 510,-145 d 9
+-layer m DIM c green DIM
+
+dimlinear 330,-235 330,-130 300,-182.5
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 400,-235 400,-229 375,-232
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 530,-134 530,-130 555,-132
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 330,-130 335,-130 360,-115
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 420,-235 530,-235 475,-260
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 330,-235 530,-235 430,-285
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 330,-100 4 0 SECTION through slot centre (x = 50)
+
+-layer m GEO c white GEO
+

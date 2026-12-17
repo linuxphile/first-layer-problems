@@ -1,0 +1,52 @@
+{
+  "modules": 2,
+  "safety_factors": {
+    "floor_strip": 44.22604422604423,
+    "top_shelf": 51.094027202838554,
+    "back_wall": 848.3290488431876
+  },
+  "rod_tension_n": 77.8,
+  "parts": {
+    "hanger_2bay": {
+      "print_size": [
+        202.0,
+        105.0,
+        200.0
+      ],
+      "volume_cm3": 720.12
+    },
+    "shelf_2bay": {
+      "print_size": [
+        202.0,
+        130.0,
+        200.0
+      ],
+      "volume_cm3": 759.21
+    },
+    "side_panel": {
+      "print_size": [
+        200.0,
+        248.0,
+        8.0
+      ],
+      "volume_cm3": 262.01
+    },
+    "charger_plate": {
+      "print_size": [
+        120.0,
+        120.0,
+        25.0
+      ],
+      "volume_cm3": 141.11
+    },
+    "fit_test_slice": {
+      "print_size": [
+        100.0,
+        105.0,
+        20.0
+      ],
+      "volume_cm3": 29.42
+    }
+  },
+  "three_mf": true
+}

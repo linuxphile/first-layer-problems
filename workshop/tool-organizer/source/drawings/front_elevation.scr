@@ -1,0 +1,107 @@
+dimscale 2
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+-layer m HID c cyan HID
+
+-layer m TOOL c magenta TOOL
+
+-layer m NOTE c yellow NOTE
+
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 0,300 7 0 SHEET front_elevation   units: mm
+
+-layer m GEO c white GEO
+
+rectang 0,0 8,248
+rectang 408,0 416,248
+rectang 8,0 208,105
+rectang 13,6 203,101
+rectang 8,105 208,235
+rectang 13,109 203,229
+rectang 105.5,6 110.5,101
+rectang 208,0 408,105
+rectang 213,6 403,101
+rectang 208,105 408,235
+rectang 213,109 403,229
+rectang 305.5,6 310.5,101
+-layer m HID c cyan HID
+
+line 0,90 416,90
+
+line 0,220 416,220
+
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,0 416,0 208,-30
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 8,0 208,0 108,-60
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 208,0 408,0 308,-60
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,0 8,0 38,-90
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,0 0,90 -30,45
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,0 0,220 -60,110
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 0,0 0,248 -90,124
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 416,0 416,105 446,52.5
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 416,105 416,235 446,170
+-layer m GEO c white GEO
+
+-layer m DIM c green DIM
+
+dimlinear 416,0 416,235 481,117.5
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 0,286 5 0 FRONT ELEVATION: 2 modules, hanger tier below shelf tier, side panels at both ends
+
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 0,260 4 0 Viewed from the front: +X = viewer's left. The drawing's left end is the +X end.
+
+-layer m GEO c white GEO
+
+-layer m NOTE c yellow NOTE
+
+text 0,273 4 0 Key cones (d10 x 2) protrude 2 mm on the +X face of each module and are not shown. Cyan lines: rod centres.
+
+-layer m GEO c white GEO
+
