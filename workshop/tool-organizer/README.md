@@ -20,14 +20,20 @@ Designed and checked in software. Not yet printed.
 
 ## Why
 
-The starting point was a set of DeWalt 20V cordless tools and a common plywood wall cabinet design: a row of slotted bays that drills hang in, with an enclosed shelf above and an open shelf on top. The goal was the same layout as printed parts, with these requirements:
+The drills hung on a pegboard over the workbench. Their accessories ended up everywhere and were frequently misplaced. The chargers were on the same pegboard and awkward to reach.
+
+The reference was a common plywood wall cabinet: a row of slotted bays that the drills hang in, an enclosed shelf above, and an open shelf on top. Three printers, AI assistants and scriptable CAD tools made printing it more convenient than cutting plywood. Buying a rack was not considered for long: building it is the point, and a level of self-sufficiency is never a bad thing.
+
+The organizer goes on the wall over the workbench. The requirements that shaped it:
 
 - Sturdy enough for drills and impact drivers with batteries attached.
-- Not specific to one brand. The slot and bay geometry is generic, intended to fit DeWalt, Milwaukee, Ryobi, Makita and Ridgid 18 V class tools.
-- Modular width. The side panels are the same part at any width, and the minimum unit is one two-bay module.
+- Not specific to one brand. The tools on hand are DeWalt 20V; the slot and bay geometry is generic, intended to fit Milwaukee, Ryobi, Makita and Ridgid 18 V class tools as well.
+- Modular width, for two reasons: the unit can grow as tools are added, and anyone else can build it at the width their wall allows. The side panels are the same part at any width, and the minimum unit is one two-bay module.
 - Structurally sound once assembled. Threaded rods run the full width and clamp the modules and side panels into one beam, so rigidity does not depend on the wall.
 - Printable in PETG on a 256 mm bed without supports. PETG-CF is optional for the hanger modules.
-- A place to mount battery chargers, on the side panels.
+- Chargers on the side panels. This puts them within easy reach and keeps charged batteries next to the drills.
+
+The design is published free because the community of builders has given the author plenty, and after an adult lifetime of advocating for open source it was time to give something back.
 
 ## Files
 

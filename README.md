@@ -32,7 +32,7 @@ Steps for adding a model: [`docs/adding-a-model.md`](docs/adding-a-model.md).
 
 ## How the models are made
 
-The models are designed in conversation with an LLM coding agent and built by scripts the agent writes. The usual sequence:
+The models are designed in conversation with an LLM coding agent and built by scripts the agent writes. The reason is time: describing a part to an agent is faster than relearning the AutoCAD skills last used in high school shop class. The usual sequence:
 
 1. Requirements are stated in plain language, sometimes with a reference photo.
 2. The agent writes a design document: goals, constraints, the approaches considered and the one chosen. Nothing is built until the design is approved.
